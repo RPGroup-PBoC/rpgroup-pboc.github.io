@@ -1,4 +1,12 @@
 2026:
+  
+  - title: "A differential geometry of gene regulatory networks"
+    author: "Joseph A. Landsittel, Gabriel L. Salmon, Rob Phillips and Madhav Mani"
+    journal: preprint on arXiv
+    links:
+      DOI: "https://doi.org/10.48550/arXiv.2612.12288"
+      PDF: "Landsittel2026.pdf"
+
   - title: "The Trajectory Statistics of Biological Exploratory Dynamics"
     author: "Sara D. Mahdavi<sup>☭</sup>, Gabriel L. Salmon<sup>☭</sup>, Minakshi Ashok, Madhav Mani, Marc Kirschner, Jane Kondev and Rob Phillips" 
     journal: preprint on biorXiv
